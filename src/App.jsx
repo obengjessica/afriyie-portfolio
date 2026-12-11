@@ -149,7 +149,7 @@ const Portfolio = () => {
 
   const skills = {
     "Frontend Development": ["HTML5", "CSS3", "JavaScript (ES6+)", "React.js", "React Native", "Tailwind CSS", "ShadCN UI", "Vite"],
-    "Programming": ["Java", "C++", "Python"],
+    "Programming": ["Java", "Python", "C++", "PHP", "OOP (Java, Python, PHP)"],
     "UI/UX Design": ["Figma", "Adobe Photoshop", "Canva", "Framer Motion", "Responsive Design", "Accessibility"],
     "Creative & Media": ["Video Editing", "3D Animation", "Graphic Design", "Camera Operations"],
     "Tools & More": ["Git & GitHub", "Agile/Scrum", "VS Code", "Postman", "Cybersecurity Basics"]
@@ -304,18 +304,14 @@ const Portfolio = () => {
               </p>
 
               <div className="flex flex-wrap justify-center md:justify-start gap-4 mb-8">
-                <button
-                  onClick={() => {
-                    const link = document.createElement('a');
-                    link.href = 'data:text/plain;charset=utf-8,Jessica Afriyie - CV';
-                    link.download = 'Jessica_Afriyie_CV.pdf';
-                    link.click();
-                  }}
+                <a
+                  href="/Jessica-Afriyie-CV.pdf"
+                  download="Jessica-Afriyie-CV.pdf"
                   className="px-6 py-3 rounded-full bg-gradient-to-r from-cyan-500 to-pink-500 hover:from-cyan-600 hover:to-pink-600 transition-all transform hover:scale-105 flex items-center gap-2 shadow-lg hover:shadow-cyan-500/50"
                 >
                   <Download className="w-5 h-5" />
                   Download CV
-                </button>
+                </a>
                 <button
                   onClick={() => scrollToSection('contact')}
                   className={`px-6 py-3 rounded-full ${darkMode ? 'bg-white/10 hover:bg-white/20' : 'bg-black/10 hover:bg-black/20'} backdrop-blur-sm transition-all transform hover:scale-105 flex items-center gap-2`}
